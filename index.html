@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="main-contanier ">
+        <h4>signup & Login </h4>
+
+        <div id="signupform">
+            <h3 class="head">signup</h3>
+            <input id="signupname" type="name" placeholder="name...">
+            <input id="signupemail" type="email" placeholder="email...">
+            <input id="signuppassword" type="password" placeholder="password..."><br>
+            <button class="btn" onclick="signUp()">Signup</button>
+            <div class="toggle_data" onclick="toggleform()">alerady you have an account? Login</div>
+        </div>
+
+        <div id="loginform">
+            <h3>Login form</h3>
+            <input id="loginname" type="name" placeholder="name...">
+            <input id="loginemail" type="email" placeholder="email...">
+            <input id="loginpassword" type="password" placeholder="password..."><br>
+            <button class="btn" onclick="Login()">Login</button>
+            <div class="toggle_data" onclick="toggleform()">Don't have an account? Sign Up</div>
+        </div>
+
+
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>

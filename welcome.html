@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Welcome</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="welcomePage">
+    <h2>Welcome, <span id="welcomeUser"></span>!</h2>
+    <button onclick="logOut()">Logout</button>
+  </div>
+
+  <script>
+    const username = localStorage.getItem("loggedInUser");
+    if (!username) {
+        alert("Unauthorized access! Please login.");
+        window.location.href = "index.html";
+    } else {
+        document.getElementById("welcomeUser").textContent = username;
+    }
+
+    function logOut() {
+        localStorage.removeItem("token");
+        // localStorage.removeItem("loggedInUser");
+        window.location.href = "index.html";
+    }
+
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
